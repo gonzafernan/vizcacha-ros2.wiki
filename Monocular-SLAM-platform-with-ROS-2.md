@@ -12,3 +12,10 @@ The OS used is Raspberry Pi OS (64-bit). It is the official Debian-based operati
 Raspbian OS documentation: https://www.raspberrypi.com/software/operating-systems/
 
 The software for the project is based on Docker. Hence it's installation is required. It can be done following the official documentation: https://docs.docker.com/engine/install/debian/
+
+After its installation the user should be added to the docker group for Docker to have access without `sudo`:
+```bash
+sudo usermod -aG docker $USER
+```
+
+The group change only takes effect after log out and log back in so reboot is required.
