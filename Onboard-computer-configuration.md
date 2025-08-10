@@ -1,5 +1,3 @@
-# Onboard computer configuration
-
 ## Onboard computer hardware
 As onboard computer a Raspberry Pi 5 was used. It is a compact single-board computer featuring a 64-bit quad-core Arm Cortex-A76 processor running at 2.4 GHz, delivering up to 2–3x the performance of the Raspberry Pi 4. It includes 4GB or 8GB LPDDR4X RAM options, dual 4Kp60 HDMI outputs, a PCIe 2.0 lane via FPC connector, USB 3.0 and USB 2.0 ports, Gigabit Ethernet, and support for microSD or NVMe boot. Additional features include dual camera/display interfaces, a real-time clock (RTC) with battery backup support, and enhanced power management via a new RP1 I/O controller.
 
